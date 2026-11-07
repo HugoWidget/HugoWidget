@@ -36,6 +36,7 @@ HugoWidget 是一个专注于 **Windows 平台下希沃教学设备辅助工具*
 | **一站式控制台**  | HugoProgs                                                    | 整合上述所有功能的命令行菜单系统，支持 .hps 脚本自动执行     |
 | **图形界面版本**  | HugoWidgets                                                  | 提供友好 GUI                                                 |
 | **测试**          | HugoTest                                                     | 模拟希沃功能用于测试                                         |
+| **Bat脚本**       | HugoBats                                                     | 应急时稳定可用的 `.bat` 脚本                                 |
 | **项目索引**      | awesome-seewo                                                | 列举 GitHub 上希沃相关项目以便于查阅                         |
 
 还有`HugoUtils`项目，为包含了上述几乎所有功能的公共库，上述大部分项目都依赖于`HugoUtils`和其包含的`WinUtils`项目
